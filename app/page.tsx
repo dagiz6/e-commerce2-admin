@@ -12,7 +12,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { User, ShoppingBag, LogOut } from "lucide-react";
-import DashboardLayout from "./dashboard/layout";
 import { SignInForm } from "@/components/auth/sign-in-form";
 import { useRouter } from "next/navigation";  
 
